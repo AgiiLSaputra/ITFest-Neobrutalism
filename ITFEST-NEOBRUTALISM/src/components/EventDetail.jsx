@@ -32,18 +32,21 @@ const eventsData = {
     heroImg: "/img/hackathon.webp",
     mascotImg: "/img/MaskotHackathon.png",
     description:
-      "Kompetisi pengembangan solusi digital berbasis Web Application dengan tema \"Technology for Sustainable Impact\". Peserta identifikasi permasalahan nyata, rancang solusi inovatif, dan implementasikan sesuai subtema SDG di MILAD IT FEST 19.",
+      'Kompetisi pengembangan solusi digital berbasis Web Application dengan tema "Technology for Sustainable Impact". Peserta identifikasi permasalahan nyata, rancang solusi inovatif, dan implementasikan sesuai subtema SDG di MILAD IT FEST 19.',
     daftarLink: "https://forms.gle/uPtpzmGkGBmW9fQs7",
     daftarBg: "bg-neo-pink",
     guidebookLink:
       "https://drive.google.com/file/d/1o-f42Ae35rhadpSdCLi45wSRVUfFdGxa/view?usp=drive_link",
     about: [
-      "Tema \"Technology for Sustainable Impact\" dengan subtema SDG: Kesehatan, Pendidikan, Pekerjaan & Ekonomi, serta Kota & Komunitas Berkelanjutan.",
+      'Tema "Technology for Sustainable Impact" dengan subtema SDG: Kesehatan, Pendidikan, Pekerjaan & Ekonomi, serta Kota & Komunitas Berkelanjutan.',
       "Tim 2–4 orang dari SMA/SMK sederajat atau mahasiswa aktif D3/D4/S1 se-Indonesia. Biaya Rp160.000/tim (Batch 1) dan Rp180.000/tim (Batch 2).",
       "Tahapan: proposal → screening → finalis → Hackathon Day luring di Aula Gedung A Fakultas Teknik UIR, dilanjutkan Pitching & Demo.",
     ],
     rules: [
-      { icon: "group", text: "Tim terdiri dari 2–4 orang dengan satu ketua tim. Satu peserta hanya boleh tergabung dalam satu tim." },
+      {
+        icon: "group",
+        text: "Tim terdiri dari 2–4 orang dengan satu ketua tim. Satu peserta hanya boleh tergabung dalam satu tim.",
+      },
       {
         icon: "school",
         text: "Terbuka untuk siswa SMA/SMK sederajat dan mahasiswa aktif D3/D4/S1 di seluruh Indonesia.",
@@ -62,20 +65,83 @@ const eventsData = {
       },
     ],
     prizes: [
-      { icon: "workspace_premium", place: "E-Certificate Resmi", amount: "Semua Peserta", bg: "bg-neo-yellow" },
-      { icon: "emoji_events", place: "Trophy / Medali", amount: "Untuk Juara", bg: "bg-cream" },
-      { icon: "redeem", place: "Merchandise Event", amount: "", bg: "bg-cream" },
+      {
+        icon: "workspace_premium",
+        place: "E-Certificate Resmi",
+        amount: "Semua Peserta",
+        bg: "bg-neo-yellow",
+      },
+      {
+        icon: "emoji_events",
+        place: "Trophy / Medali",
+        amount: "Untuk Juara",
+        bg: "bg-cream",
+      },
+      {
+        icon: "redeem",
+        place: "Merchandise Event",
+        amount: "",
+        bg: "bg-cream",
+      },
     ],
     timeline: [
-      { dateFormatted: "16 – 31 Oktober 2026", endDateIso: "2026-10-31T23:59:59+07:00", title: "Pendaftaran Batch 1", description: "Pendaftaran daring melalui formulir resmi panitia." },
-      { dateFormatted: "1 – 19 November 2026", endDateIso: "2026-11-19T23:59:59+07:00", title: "Pendaftaran Batch 2", description: "Pendaftaran daring melalui formulir resmi panitia." },
-      { dateFormatted: "19 November 2026", endDateIso: "2026-11-19T23:59:59+07:00", title: "Batas Pengumpulan Proposal", description: "Batas akhir pengumpulan proposal ide solusi sesuai subtema yang dipilih." },
-      { dateFormatted: "20 – 27 November 2026", endDateIso: "2026-11-27T23:59:59+07:00", title: "Screening Proposal", description: "Seleksi proposal berdasarkan kriteria yang telah ditentukan." },
-      { dateFormatted: "28 November 2026", endDateIso: "2026-11-28T23:59:59+07:00", title: "Pengumuman Finalis", description: "Pengumuman tim yang lolos sebagai finalis." },
-      { dateFormatted: "29 November 2026", endDateIso: "2026-11-29T23:59:59+07:00", title: "Technical Meeting", description: "Penjelasan teknis pelaksanaan kompetisi kepada finalis." },
-      { dateFormatted: "5 Desember 2026", endDateIso: "2026-12-05T23:59:59+07:00", title: "Hackathon Day", description: "Pengembangan Web Application secara luring di UIR." },
-      { dateFormatted: "6 Desember 2026", endDateIso: "2026-12-06T23:59:59+07:00", title: "Pitching & Demo", description: "Presentasi dan demonstrasi produk di hadapan dewan juri." },
-      { dateFormatted: "10 Desember 2026", endDateIso: "2026-12-10T23:59:59+07:00", title: "Seminar Nasional & Awarding", description: "Seminar Nasional serta pengumuman dan penghargaan pemenang." },
+      {
+        dateFormatted: "16 – 31 Oktober 2026",
+        endDateIso: "2026-10-31T23:59:59+07:00",
+        title: "Pendaftaran Batch 1",
+        description: "Pendaftaran daring melalui formulir resmi panitia.",
+      },
+      {
+        dateFormatted: "1 – 19 November 2026",
+        endDateIso: "2026-11-19T23:59:59+07:00",
+        title: "Pendaftaran Batch 2",
+        description: "Pendaftaran daring melalui formulir resmi panitia.",
+      },
+      {
+        dateFormatted: "19 November 2026",
+        endDateIso: "2026-11-19T23:59:59+07:00",
+        title: "Batas Pengumpulan Proposal",
+        description:
+          "Batas akhir pengumpulan proposal ide solusi sesuai subtema yang dipilih.",
+      },
+      {
+        dateFormatted: "20 – 27 November 2026",
+        endDateIso: "2026-11-27T23:59:59+07:00",
+        title: "Screening Proposal",
+        description:
+          "Seleksi proposal berdasarkan kriteria yang telah ditentukan.",
+      },
+      {
+        dateFormatted: "28 November 2026",
+        endDateIso: "2026-11-28T23:59:59+07:00",
+        title: "Pengumuman Finalis",
+        description: "Pengumuman tim yang lolos sebagai finalis.",
+      },
+      {
+        dateFormatted: "29 November 2026",
+        endDateIso: "2026-11-29T23:59:59+07:00",
+        title: "Technical Meeting",
+        description: "Penjelasan teknis pelaksanaan kompetisi kepada finalis.",
+      },
+      {
+        dateFormatted: "5 Desember 2026",
+        endDateIso: "2026-12-05T23:59:59+07:00",
+        title: "Hackathon Day",
+        description: "Pengembangan Web Application secara luring di UIR.",
+      },
+      {
+        dateFormatted: "6 Desember 2026",
+        endDateIso: "2026-12-06T23:59:59+07:00",
+        title: "Pitching & Demo",
+        description: "Presentasi dan demonstrasi produk di hadapan dewan juri.",
+      },
+      {
+        dateFormatted: "10 Desember 2026",
+        endDateIso: "2026-12-10T23:59:59+07:00",
+        title: "Seminar Nasional & Awarding",
+        description:
+          "Seminar Nasional serta pengumuman dan penghargaan pemenang.",
+      },
     ],
     accentBg: "bg-neo-blue",
     tagBg: "bg-neo-pink",
@@ -109,14 +175,46 @@ const eventsData = {
       { icon: "emoji_events", text: "Fair play adalah prioritas utama." },
     ],
     prizes: [
-      { icon: "workspace_premium", place: "E-Certificate Resmi", amount: "Semua Peserta", bg: "bg-neo-yellow" },
-      { icon: "emoji_events", place: "Trophy / Medali", amount: "Untuk Juara", bg: "bg-cream" },
-      { icon: "redeem", place: "Merchandise Event", amount: "", bg: "bg-cream" },
+      {
+        icon: "workspace_premium",
+        place: "E-Certificate Resmi",
+        amount: "Semua Peserta",
+        bg: "bg-neo-yellow",
+      },
+      {
+        icon: "emoji_events",
+        place: "Trophy / Medali",
+        amount: "Untuk Juara",
+        bg: "bg-cream",
+      },
+      {
+        icon: "redeem",
+        place: "Merchandise Event",
+        amount: "",
+        bg: "bg-cream",
+      },
     ],
     timeline: [
-      { dateFormatted: "24 November 2026", endDateIso: "2026-11-24T23:59:59+07:00", title: "Pendaftaran", description: "Pendaftaran tim Mobile Legends dibuka hingga kuota 32 tim terpenuhi." },
-      { dateFormatted: "25 November 2026", endDateIso: "2026-11-25T23:59:59+07:00", title: "Technical Meeting (Online)", description: "Pengundian bracket dan pembacaan rulebook pertandingan." },
-      { dateFormatted: "27 – 29 November 2026", endDateIso: "2026-11-29T23:59:59+07:00", title: "Main Event & Grand Final", description: "Pertandingan babak knockout dan babak puncaknya di Stage Utama." },
+      {
+        dateFormatted: "24 November 2026",
+        endDateIso: "2026-11-24T23:59:59+07:00",
+        title: "Pendaftaran",
+        description:
+          "Pendaftaran tim Mobile Legends dibuka hingga kuota 32 tim terpenuhi.",
+      },
+      {
+        dateFormatted: "25 November 2026",
+        endDateIso: "2026-11-25T23:59:59+07:00",
+        title: "Technical Meeting (Online)",
+        description: "Pengundian bracket dan pembacaan rulebook pertandingan.",
+      },
+      {
+        dateFormatted: "27 – 29 November 2026",
+        endDateIso: "2026-11-29T23:59:59+07:00",
+        title: "Main Event & Grand Final",
+        description:
+          "Pertandingan babak knockout dan babak puncaknya di Stage Utama.",
+      },
     ],
     accentBg: "bg-neo-pink",
     tagBg: "bg-neo-blue",
@@ -148,14 +246,44 @@ const eventsData = {
       { icon: "schedule", text: "Jadwal pertandingan akan diumumkan H-3." },
     ],
     prizes: [
-      { icon: "workspace_premium", place: "E-Certificate Resmi", amount: "Semua Peserta", bg: "bg-neo-yellow" },
-      { icon: "emoji_events", place: "Medali Juara", amount: "Untuk Juara", bg: "bg-cream" },
-      { icon: "redeem", place: "Merchandise Event", amount: "", bg: "bg-cream" },
+      {
+        icon: "workspace_premium",
+        place: "E-Certificate Resmi",
+        amount: "Semua Peserta",
+        bg: "bg-neo-yellow",
+      },
+      {
+        icon: "emoji_events",
+        place: "Medali Juara",
+        amount: "Untuk Juara",
+        bg: "bg-cream",
+      },
+      {
+        icon: "redeem",
+        place: "Merchandise Event",
+        amount: "",
+        bg: "bg-cream",
+      },
     ],
     timeline: [
-      { dateFormatted: "1 Oktober – 24 November 2026", endDateIso: "2026-11-24T23:59:59+07:00", title: "Masa Pendaftaran Registrasi", description: "Pendaftaran peserta dan verifikasi berkas identitas." },
-      { dateFormatted: "2 Desember 2026", endDateIso: "2026-12-02T23:59:59+07:00", title: "Technical Meeting", description: "Penjelasan peraturan pertandingan dan drawing lawan." },
-      { dateFormatted: "5 – 6 Desember 2026", endDateIso: "2026-12-06T23:59:59+07:00", title: "Pertandingan Babak Penyisihan - Final", description: "Pelaksanaan pertandingan di Lapangan Indoor GSG UIR." },
+      {
+        dateFormatted: "1 Oktober – 24 November 2026",
+        endDateIso: "2026-11-24T23:59:59+07:00",
+        title: "Masa Pendaftaran Registrasi",
+        description: "Pendaftaran peserta dan verifikasi berkas identitas.",
+      },
+      {
+        dateFormatted: "2 Desember 2026",
+        endDateIso: "2026-12-02T23:59:59+07:00",
+        title: "Technical Meeting",
+        description: "Penjelasan peraturan pertandingan dan drawing lawan.",
+      },
+      {
+        dateFormatted: "5 – 6 Desember 2026",
+        endDateIso: "2026-12-06T23:59:59+07:00",
+        title: "Pertandingan Babak Penyisihan - Final",
+        description: "Pelaksanaan pertandingan di Lapangan Indoor GSG UIR.",
+      },
     ],
     accentBg: "bg-neo-green",
     tagBg: "bg-neo-yellow",
@@ -169,7 +297,7 @@ const eventsData = {
     heroImg: "/img/ITEXPO.webp",
     description:
       "Pameran karya inovasi mahasiswa dan startup teknologi. Lihat langsung proyek masa depan di MILAD IT FEST 19.",
-    daftarLink: "https://kampushub.my.id/event/e4496c12-5371-4751-b011-f254e290c708",
+    daftarLink: "https://forms.gle/izDyEvoMW2PJu8tT8",
     daftarBg: "bg-neo-blue",
     daftarNote: "Pendaftaran sedang dibuka. Daftar sekarang!",
     about: [
@@ -193,13 +321,39 @@ const eventsData = {
       },
     ],
     prizes: [
-      { icon: "workspace_premium", place: "E-Certificate Resmi", amount: "Semua Peserta", bg: "bg-neo-yellow" },
-      { icon: "thumb_up", place: "Best Exhibit", amount: "Karya Favorit", bg: "bg-cream" },
-      { icon: "redeem", place: "Merchandise Event", amount: "", bg: "bg-cream" },
+      {
+        icon: "workspace_premium",
+        place: "E-Certificate Resmi",
+        amount: "Semua Peserta",
+        bg: "bg-neo-yellow",
+      },
+      {
+        icon: "thumb_up",
+        place: "Best Exhibit",
+        amount: "Karya Favorit",
+        bg: "bg-cream",
+      },
+      {
+        icon: "redeem",
+        place: "Merchandise Event",
+        amount: "",
+        bg: "bg-cream",
+      },
     ],
     timeline: [
-      { dateFormatted: "Sedang Berlangsung", title: "Pendaftaran Stand / Booth Karya", description: "Pendaftaran tim/karya mahasiswa yang ingin membuka booth expo dibuka melalui halaman pendaftaran resmi." },
-      { dateFormatted: "9 – 10 Desember 2026", endDateIso: "2026-12-10T23:59:59+07:00", title: "Pelaksanaan Tech Innovation Expo", description: "Pameran berlangsung bersamaan dengan Seminar Nasional di Kampus UIR." },
+      {
+        dateFormatted: "Sedang Berlangsung",
+        title: "Pendaftaran Stand / Booth Karya",
+        description:
+          "Pendaftaran tim/karya mahasiswa yang ingin membuka booth expo dibuka melalui halaman pendaftaran resmi.",
+      },
+      {
+        dateFormatted: "9 – 10 Desember 2026",
+        endDateIso: "2026-12-10T23:59:59+07:00",
+        title: "Pelaksanaan Tech Innovation Expo",
+        description:
+          "Pameran berlangsung bersamaan dengan Seminar Nasional di Kampus UIR.",
+      },
     ],
     accentBg: "bg-neo-yellow",
     tagBg: "bg-neo-blue",
@@ -213,7 +367,8 @@ const eventsData = {
     heroImg: "/img/Foto.webp",
     description:
       "Perluas wawasanmu bersama pakar industri teknologi dalam seminar bertema masa depan AI di MILAD IT FEST 19.",
-    daftarLink: "https://kampushub.my.id/event/e4496c12-5371-4751-b011-f254e290c708",
+    daftarLink:
+      "https://kampushub.my.id/event/e4496c12-5371-4751-b011-f254e290c708",
     daftarBg: "bg-neo-pink",
     daftarNote: "Pendaftaran sedang dibuka. Daftar sekarang!",
     about: [
@@ -237,13 +392,39 @@ const eventsData = {
       { icon: "wifi", text: "Akses Wi-Fi gratis tersedia di venue." },
     ],
     prizes: [
-      { icon: "workspace_premium", place: "E-Certificate Nasional", amount: "Semua Peserta", bg: "bg-neo-yellow" },
-      { icon: "restaurant", place: "Snack Box", amount: "Semua Peserta", bg: "bg-cream" },
-      { icon: "redeem", place: "Doorprize", amount: "Menarik Lainnya", bg: "bg-cream" },
+      {
+        icon: "workspace_premium",
+        place: "E-Certificate Nasional",
+        amount: "Semua Peserta",
+        bg: "bg-neo-yellow",
+      },
+      {
+        icon: "restaurant",
+        place: "Snack Box",
+        amount: "Semua Peserta",
+        bg: "bg-cream",
+      },
+      {
+        icon: "redeem",
+        place: "Doorprize",
+        amount: "Menarik Lainnya",
+        bg: "bg-cream",
+      },
     ],
     timeline: [
-      { dateFormatted: "Sedang Berlangsung", title: "Masa Registrasi Peserta", description: "Pendaftaran peserta seminar nasional dibuka melalui halaman pendaftaran resmi." },
-      { dateFormatted: "9 – 10 Desember 2026", endDateIso: "2026-12-10T23:59:59+07:00", title: "Pelaksanaan Seminar Nasional & Closing Ceremony", description: "Sesi keynote speech, Q&A interaktif, doorprize, dan penutupan MILAD IT FEST 19." },
+      {
+        dateFormatted: "Sedang Berlangsung",
+        title: "Masa Registrasi Peserta",
+        description:
+          "Pendaftaran peserta seminar nasional dibuka melalui halaman pendaftaran resmi.",
+      },
+      {
+        dateFormatted: "9 – 10 Desember 2026",
+        endDateIso: "2026-12-10T23:59:59+07:00",
+        title: "Pelaksanaan Seminar Nasional & Closing Ceremony",
+        description:
+          "Sesi keynote speech, Q&A interaktif, doorprize, dan penutupan MILAD IT FEST 19.",
+      },
     ],
     accentBg: "bg-neo-blue",
     tagBg: "bg-neo-green",
@@ -278,7 +459,7 @@ const eventsData = {
       {
         title: "Keynote Speech",
         description:
-          "Pidato utama bertema \"The Future of AI: Opportunities & Challenges for Indonesia\".",
+          'Pidato utama bertema "The Future of AI: Opportunities & Challenges for Indonesia".',
       },
       {
         title: "Sesi Tanya Jawab",
@@ -317,27 +498,96 @@ const eventsData = {
         icon: "design_services",
         text: "Karya berupa wireframe + high-fidelity mockup (Figma, Sketch, atau Adobe XD).",
       },
-      { icon: "groups", text: "Dikerjakan secara individu atau tim maksimal 3 orang." },
+      {
+        icon: "groups",
+        text: "Dikerjakan secara individu atau tim maksimal 3 orang.",
+      },
       {
         icon: "search",
         text: "Sertakan user persona, user flow, dan hasil riset pengguna.",
       },
-      { icon: "schedule", text: "Durasi 4 jam saat hari pelaksanaan, presentasi karya maksimal 5 menit." },
+      {
+        icon: "schedule",
+        text: "Durasi 4 jam saat hari pelaksanaan, presentasi karya maksimal 5 menit.",
+      },
     ],
     prizes: [
-      { icon: "workspace_premium", place: "E-Certificate Resmi", amount: "Semua Peserta", bg: "bg-neo-yellow" },
-      { icon: "emoji_events", place: "Uang Pembinaan", amount: "Untuk Juara", bg: "bg-cream" },
-      { icon: "redeem", place: "Merchandise Event", amount: "", bg: "bg-cream" },
+      {
+        icon: "workspace_premium",
+        place: "E-Certificate Resmi",
+        amount: "Semua Peserta",
+        bg: "bg-neo-yellow",
+      },
+      {
+        icon: "emoji_events",
+        place: "Uang Pembinaan",
+        amount: "Untuk Juara",
+        bg: "bg-cream",
+      },
+      {
+        icon: "redeem",
+        place: "Merchandise Event",
+        amount: "",
+        bg: "bg-cream",
+      },
     ],
     timeline: [
-      { dateFormatted: "16 – 31 Oktober 2026", endDateIso: "2026-10-31T23:59:59+07:00", title: "Pendaftaran Batch 1", description: "Pendaftaran daring melalui formulir resmi panitia beserta verifikasi identitas mahasiswa aktif UIR." },
-      { dateFormatted: "1 – 19 November 2026", endDateIso: "2026-11-19T23:59:59+07:00", title: "Pendaftaran Batch 2", description: "Pendaftaran daring melalui formulir resmi panitia beserta verifikasi identitas mahasiswa aktif UIR." },
-      { dateFormatted: "19 November 2026", endDateIso: "2026-11-19T23:59:59+07:00", title: "Batas Pengumpulan Karya", description: "Batas akhir pengumpulan karya desain sesuai studi kasus yang ditentukan panitia." },
-      { dateFormatted: "20 – 27 November 2026", endDateIso: "2026-11-27T23:59:59+07:00", title: "Penilaian & Penyisihan", description: "Dewan juri menilai karya peserta untuk menentukan tim yang lolos ke babak final." },
-      { dateFormatted: "28 November 2026", endDateIso: "2026-11-28T23:59:59+07:00", title: "Pengumuman Finalis", description: "Pengumuman peserta yang lolos sebagai finalis UI/UX Design Competition." },
-      { dateFormatted: "29 November 2026", endDateIso: "2026-11-29T23:59:59+07:00", title: "Technical Meeting", description: "Penjelasan teknis pelaksanaan babak final kepada seluruh finalis." },
-      { dateFormatted: "5 Desember 2026", endDateIso: "2026-12-05T23:59:59+07:00", title: "Final Presentation", description: "Presentasi dan pitch karya final di hadapan dewan juri MILAD IT FEST 19." },
-      { dateFormatted: "10 Desember 2026", endDateIso: "2026-12-10T23:59:59+07:00", title: "Seminar Nasional & Awarding", description: "Seminar Nasional serta pengumuman dan penghargaan pemenang." },
+      {
+        dateFormatted: "16 – 31 Oktober 2026",
+        endDateIso: "2026-10-31T23:59:59+07:00",
+        title: "Pendaftaran Batch 1",
+        description:
+          "Pendaftaran daring melalui formulir resmi panitia beserta verifikasi identitas mahasiswa aktif UIR.",
+      },
+      {
+        dateFormatted: "1 – 19 November 2026",
+        endDateIso: "2026-11-19T23:59:59+07:00",
+        title: "Pendaftaran Batch 2",
+        description:
+          "Pendaftaran daring melalui formulir resmi panitia beserta verifikasi identitas mahasiswa aktif UIR.",
+      },
+      {
+        dateFormatted: "19 November 2026",
+        endDateIso: "2026-11-19T23:59:59+07:00",
+        title: "Batas Pengumpulan Karya",
+        description:
+          "Batas akhir pengumpulan karya desain sesuai studi kasus yang ditentukan panitia.",
+      },
+      {
+        dateFormatted: "20 – 27 November 2026",
+        endDateIso: "2026-11-27T23:59:59+07:00",
+        title: "Penilaian & Penyisihan",
+        description:
+          "Dewan juri menilai karya peserta untuk menentukan tim yang lolos ke babak final.",
+      },
+      {
+        dateFormatted: "28 November 2026",
+        endDateIso: "2026-11-28T23:59:59+07:00",
+        title: "Pengumuman Finalis",
+        description:
+          "Pengumuman peserta yang lolos sebagai finalis UI/UX Design Competition.",
+      },
+      {
+        dateFormatted: "29 November 2026",
+        endDateIso: "2026-11-29T23:59:59+07:00",
+        title: "Technical Meeting",
+        description:
+          "Penjelasan teknis pelaksanaan babak final kepada seluruh finalis.",
+      },
+      {
+        dateFormatted: "5 Desember 2026",
+        endDateIso: "2026-12-05T23:59:59+07:00",
+        title: "Final Presentation",
+        description:
+          "Presentasi dan pitch karya final di hadapan dewan juri MILAD IT FEST 19.",
+      },
+      {
+        dateFormatted: "10 Desember 2026",
+        endDateIso: "2026-12-10T23:59:59+07:00",
+        title: "Seminar Nasional & Awarding",
+        description:
+          "Seminar Nasional serta pengumuman dan penghargaan pemenang.",
+      },
     ],
     accentBg: "bg-neo-pink",
     tagBg: "bg-neo-yellow",
