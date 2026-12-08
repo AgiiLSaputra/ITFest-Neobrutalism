@@ -107,7 +107,7 @@ const eventsData = {
       {
         dateFormatted: "20 – 27 November 2026",
         endDateIso: "2026-11-27T23:59:59+07:00",
-        title: "Screening Proposal",
+        title: "Screening",
         description:
           "Seleksi proposal berdasarkan kriteria yang telah ditentukan.",
       },
