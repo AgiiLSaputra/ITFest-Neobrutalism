@@ -180,7 +180,7 @@
 
 /* Sponsor marquee — infinite scroll with hover pause */
 .animate-sponsor-left { animation: marquee-left 45s linear infinite; will-change: transform; }
-.animate-sponsor-right { animation: marquee-right 55s linear infinite; will-change: transform; }
+.animate-sponsor-right { animation: marquee-right 70s linear infinite; will-change: transform; }
 .group:hover .animate-sponsor-left,
 .group:hover .animate-sponsor-right { animation-play-state: paused; }
 
