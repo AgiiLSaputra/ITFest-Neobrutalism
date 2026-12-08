@@ -155,6 +155,7 @@ export default function SponsorPage() {
         chipClass="bg-neo-blue text-white"
         items={sponsors}
         delay={0.2}
+        gridClass="grid-cols-2"
       />
 
       <TierSection
