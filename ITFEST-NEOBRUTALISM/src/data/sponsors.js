@@ -16,9 +16,6 @@ export const sponsors = [
     wide: true,
     link: "https://www.instagram.com/dicoding?obrf=MTg0ZmZkMjFscm5vbA==",
   },
-  { id: 3, name: "Sponsor 3", color: "bg-neo-pink" },
-  { id: 4, name: "Sponsor 4", color: "bg-neo-green" },
-  { id: 5, name: "Sponsor 5", color: "bg-neo-orange" },
 ];
 
 export const mediaPartners = [
